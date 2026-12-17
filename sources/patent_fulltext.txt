@@ -1,0 +1,1449 @@
+GB2599053A - Manipulation of data in a memory 
+        - Google Patents
+GB2599053A - Manipulation of data in a memory 
+        - Google Patents
+Manipulation of data in a memory
+{'href': 'https://patentimages.storage.googleapis.com/bc/a1/3e/96bfb80bd0d8d6/GB2599053A.pdf', 'itemprop': 'pdfLink'}
+Download PDF
+Info
+Publication number
+GB2599053A
+GB2599053A
+GB2118301.7A
+GB202118301A
+GB2599053A
+GB 2599053 A
+GB2599053 A
+GB 2599053A
+GB 202118301 A
+GB202118301 A
+GB 202118301A
+GB 2599053 A
+GB2599053 A
+GB 2599053A
+Authority
+GB
+United Kingdom
+Prior art keywords
+memory
+data
+loop
+loops
+block
+Prior art date
+2020-06-02
+Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)
+Granted
+Application number
+GB2118301.7A
+Other versions
+GB2599053B
+(
+en
+Inventor
+Vines Alan
+Spain Stephen
+Escobar Fernando
+Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)
+Imagination Technologies Ltd
+Original Assignee
+Imagination Technologies Ltd
+Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)
+2020-06-02
+Filing date
+2020-08-17
+Publication date
+2022-03-23
+2020-08-17
+Application filed by Imagination Technologies Ltd
+filed
+Critical
+Imagination Technologies Ltd
+2022-03-23
+Publication of GB2599053A
+publication
+Critical
+patent/GB2599053A/en
+2022-09-14
+Application granted
+granted
+Critical
+2022-09-14
+Publication of GB2599053B
+publication
+Critical
+patent/GB2599053B/en
+Status
+Active
+legal-status
+Critical
+Current
+2040-08-17
+Anticipated expiration
+legal-status
+Critical
+Links
+Espacenet
+Global Dossier
+Discuss
+Classifications
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06F
+—
+ELECTRIC DIGITAL DATA PROCESSING
+G06F13/00
+—
+Interconnection of, or transfer of information or other signals between, memories, input/output devices or central processing units
+G06F13/14
+—
+Handling requests for interconnection or transfer
+G06F13/16
+—
+Handling requests for interconnection or transfer for access to memory bus
+G06F13/1668
+—
+Details of memory controller
+G06F13/1673
+—
+Details of memory controller using buffers
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06F
+—
+ELECTRIC DIGITAL DATA PROCESSING
+G06F3/00
+—
+Input arrangements for transferring data to be processed into a form capable of being handled by the computer; Output arrangements for transferring data from processing unit to output unit, e.g. interface arrangements
+G06F3/06
+—
+Digital input from, or digital output to, record carriers, e.g. RAID, emulated record carriers or networked record carriers
+G06F3/0601
+—
+Interfaces specially adapted for storage systems
+G06F3/0628
+—
+Interfaces specially adapted for storage systems making use of a particular technique
+G06F3/0655
+—
+Vertical data movement, i.e. input-output transfer; data movement between one or more hosts and one or more storage devices
+G06F3/0656
+—
+Data buffering arrangements
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06F
+—
+ELECTRIC DIGITAL DATA PROCESSING
+G06F13/00
+—
+Interconnection of, or transfer of information or other signals between, memories, input/output devices or central processing units
+G06F13/14
+—
+Handling requests for interconnection or transfer
+G06F13/16
+—
+Handling requests for interconnection or transfer for access to memory bus
+G06F13/1668
+—
+Details of memory controller
+G06F13/1689
+—
+Synchronisation and timing concerns
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06F
+—
+ELECTRIC DIGITAL DATA PROCESSING
+G06F3/00
+—
+Input arrangements for transferring data to be processed into a form capable of being handled by the computer; Output arrangements for transferring data from processing unit to output unit, e.g. interface arrangements
+G06F3/06
+—
+Digital input from, or digital output to, record carriers, e.g. RAID, emulated record carriers or networked record carriers
+G06F3/0601
+—
+Interfaces specially adapted for storage systems
+G06F3/0602
+—
+Interfaces specially adapted for storage systems specifically adapted to achieve a particular effect
+G06F3/061
+—
+Improving I/O performance
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06F
+—
+ELECTRIC DIGITAL DATA PROCESSING
+G06F3/00
+—
+Input arrangements for transferring data to be processed into a form capable of being handled by the computer; Output arrangements for transferring data from processing unit to output unit, e.g. interface arrangements
+G06F3/06
+—
+Digital input from, or digital output to, record carriers, e.g. RAID, emulated record carriers or networked record carriers
+G06F3/0601
+—
+Interfaces specially adapted for storage systems
+G06F3/0628
+—
+Interfaces specially adapted for storage systems making use of a particular technique
+G06F3/0638
+—
+Organizing or formatting or addressing of data
+G06F3/064
+—
+Management of blocks
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06F
+—
+ELECTRIC DIGITAL DATA PROCESSING
+G06F3/00
+—
+Input arrangements for transferring data to be processed into a form capable of being handled by the computer; Output arrangements for transferring data from processing unit to output unit, e.g. interface arrangements
+G06F3/06
+—
+Digital input from, or digital output to, record carriers, e.g. RAID, emulated record carriers or networked record carriers
+G06F3/0601
+—
+Interfaces specially adapted for storage systems
+G06F3/0668
+—
+Interfaces specially adapted for storage systems adopting a particular infrastructure
+G06F3/0671
+—
+In-line storage system
+G06F3/0673
+—
+Single storage device
+G06F3/0679
+—
+Non-volatile semiconductor memory device, e.g. flash memory, one time programmable memory [OTP]
+G
+—
+PHYSICS
+G06
+—
+COMPUTING OR CALCULATING; COUNTING
+G06N
+—
+COMPUTING ARRANGEMENTS BASED ON SPECIFIC COMPUTATIONAL MODELS
+G06N3/00
+—
+Computing arrangements based on biological models
+G06N3/02
+—
+Neural networks
+G06N3/06
+—
+Physical realisation, i.e. hardware implementation of neural networks, neurons or parts of neurons
+G06N3/063
+—
+Physical realisation, i.e. hardware implementation of neural networks, neurons or parts of neurons using electronic means
+Y
+—
+GENERAL TAGGING OF NEW TECHNOLOGICAL DEVELOPMENTS; GENERAL TAGGING OF CROSS-SECTIONAL TECHNOLOGIES SPANNING OVER SEVERAL SECTIONS OF THE IPC; TECHNICAL SUBJECTS COVERED BY FORMER USPC CROSS-REFERENCE ART COLLECTIONS [XRACs] AND DIGESTS
+Y02
+—
+TECHNOLOGIES OR APPLICATIONS FOR MITIGATION OR ADAPTATION AGAINST CLIMATE CHANGE
+Y02D
+—
+CLIMATE CHANGE MITIGATION TECHNOLOGIES IN INFORMATION AND COMMUNICATION TECHNOLOGIES [ICT], I.E. INFORMATION AND COMMUNICATION TECHNOLOGIES AIMING AT THE REDUCTION OF THEIR OWN ENERGY USE
+Y02D10/00
+—
+Energy efficient computing, e.g. low power processors, power management or thermal management
+Landscapes
+Engineering & Computer Science
+(
+AREA
+)
+Theoretical Computer Science
+(
+AREA
+)
+Physics & Mathematics
+(
+AREA
+)
+General Engineering & Computer Science
+(
+AREA
+)
+General Physics & Mathematics
+(
+AREA
+)
+Human Computer Interaction
+(
+AREA
+)
+Health & Medical Sciences
+(
+AREA
+)
+Life Sciences & Earth Sciences
+(
+AREA
+)
+Biomedical Technology
+(
+AREA
+)
+Biophysics
+(
+AREA
+)
+Computational Linguistics
+(
+AREA
+)
+Computing Systems
+(
+AREA
+)
+Neurology
+(
+AREA
+)
+Data Mining & Analysis
+(
+AREA
+)
+Evolutionary Computation
+(
+AREA
+)
+General Health & Medical Sciences
+(
+AREA
+)
+Molecular Biology
+(
+AREA
+)
+Artificial Intelligence
+(
+AREA
+)
+Mathematical Physics
+(
+AREA
+)
+Software Systems
+(
+AREA
+)
+Memory System Of A Hierarchy Structure
+(
+AREA
+)
+Memory System
+(
+AREA
+)
+Information Transfer Systems
+(
+AREA
+)
+Complex Calculations
+(
+AREA
+)
+Abstract
+A hardware unit 200 for manipulating data stored in a memory 205 comprises: an internal buffer 210; a memory reading block 220, configured to read the data from the memory and write it to the internal buffer; a memory writing block 230, configured to read the data from the internal buffer and write it to the memory; and a control channel 240 between the memory reading and writing blocks, where the blocks are configured to communicate via the control channel to maintain synchronisation between them (e.g. 350 in Figure 3) when writing to and reading from the internal buffer. A method of manipulating a multidimensional array stored in a memory is also provided, where a step of reading the data from the internal buffer and writing it to the memory begins before a step of reading the data from the memory and writing it to the internal buffer is completed. The manipulating may comprise applying a transformation, and traversing the multidimensional array using nested loops.
+Description
+Intellectual Property Office Application No G1321183017 RTM Date:14 January 2022 The following terms are registered trade marks and should be read as such wherever they occur in this document: Java Verilog Intellectual Property Office is an operating name of the Patent Office www.gov.uk/ipo
+MANIPULATION OF DATA IN A MEMORY
+BACKGROUND
+[0001] Manipulation of data in a memory is a key enabling task in data processing systems. It is particularly relevant in the field of machine learning, where the data -for example, input or output data of a layer of a neural network -may comprise a large, multidimensional array.
+[0002] Ultimately, physical memory is accessed as a one-dimensional, linear structure. Therefore, in order to be stored in a physical memory, any multidimensional array must be written out as a one-dimensional sequence of values. These values may be stored at successive locations in one contiguous block of memory. (For the purposes of the present disclosure, fragmentation effects can be ignored.) [0003] A multidimensional array may be written to a one-dimensional memory in a variety of ways. However, different structures and formats may be useful in different 15 circumstances, at different times. This creates a need to manipulate the data stored in memory.
+[0004] In the context of neural network workloads (but not restricted to this context), it may be necessary to manipulate the data in such an array in a variety of ways. This may include transposing different dimensions of an array, resizing or concatenating arrays, converting an array to a different format (for example, for input, for output, or for processing), and conversions such as depth-to-space, space-to-depth, batch-to-space or space-to-batch.
+[0005] Conventionally, whenever such operations are required, the CPU (software) interacts with the memory to perform them.
+SUMMARY
+[0006] This Summary is provided to introduce a selection of concepts in a simplified form that are further described below in the Detailed Description. This Summary is not intended to identify key features or essential features of the claimed subject matter, nor is 30 it intended to be used to limit the scope of the claimed subject matter.
+[0007] A hardware unit for manipulating data stored in a memory is disclosed. The hardware unit comprises: an internal buffer; a memory reading block, configured to read the data from the memory and write the data to the internal buffer; a memory writing block, configured to read the data from the internal buffer and write the data to the memory. The hardware unit optionally also comprises a control channel between the memory reading block and the memory writing block, wherein the memory reading block and the memory writing block are configured to communicate via the control channel to maintain synchronisation between them when writing the data to the internal buffer and reading the data from the internal buffer, respectively. The hardware unit may be configured to apply one or more transformations to multidimensional data in the memory. The hardware unit may be configured to traverse the multidimensional array using a plurality of nested loops.
+[0008] According to an aspect, there is provided a hardware unit for manipulating data stored in a memory, the hardware unit comprising: an internal buffer; a memory reading block, configured to read the data from the memory and write the data to the internal buffer; a memory writing block, configured to read the data from the internal buffer and write the data to the memory; and a control channel between the memory reading block and the memory writing block, wherein the memory reading block and the memory writing block are configured to communicate via the control channel to maintain synchronisation between them when writing the data to the internal buffer and reading the data from the internal buffer, respectively.
+[0009] The memory is typically an external memory, which is external to the hardware unit. Each memory access block (that is, the memory reading block and the memory writing block) has access to the external memory.
+[0010] The memory reading block and the memory writing block may be collectively configured such that the data when written to the memory by the memory writing block is transformed relative to the data that was read by the memory reading block. The transformation may comprise one or more of: transposing different dimensions of an array, resizing or concatenating arrays, converting an array to a different format, and conversions such as depth-to-space, space-to-depth, batch-to-space and space-to-batch.
+[0011] The data may comprise a multidimensional array comprising a plurality of data elements, wherein at least one of the memory reading block and the memory writing block is configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array.
+[0012] "Nested" loops means that at least one inner loop iterates multiple times within 30 each iteration of at least one outer loop.
+[0013] At least one loop of the plurality of nested loops is optionally configured to iterate a different number of times depending on at least one of: (a) a loop index of at least one other loop of the plurality of nested loops; and (b) a software configurable flag.
+[0014] This can allow the at least one loop to change its size dynamically (at runtime) based on how the different data dimensions are traversed in the operation being performed. This can occur either in the memory reading block or the memory writing block. The loop index associated with a loop indicates the number of the current iteration of that loop. In some embodiments, setting a software configurable flag allows the current loop to iterate a different number of times, depending on the loop index of the other loop(s). That is, the loop may be configured to iterate a different number of times conditional on the loop index of at least one other loop and conditional on the software configurable flag.
+To [0015] Each loop of the plurality of loops is optionally configured to perform a variable number of iterations, the variable number being selected at runtime from a group comprising: a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are not in their end iteration; a second number of iterations to be performed when the one or more outer loops of the plurality of nested loops are in their is end iteration; and optionally a third number of iterations to be performed when the software configurable flag is not set. The "end" iteration is typically the last iteration. However, the inverse approach could be taken, whereby the "end" iteration is the first iteration. The use of the first number and second number of iterations may be conditional on the software configurable flag being set.
+[0016] The memory reading block is optionally configured to read the data from the memory in discrete bursts and/or the memory writing block is optionally configured to write the data to the memory in discrete bursts, the discrete bursts having a predetermined first size, wherein the memory reading block is optionally configured to write the data to the internal buffer in discrete units and/or the memory writing block is optionally configured to read the data from the internal buffer in discrete units, the discrete units having a second size, wherein the second size is different from the first size.
+[0017] Each burst typically has a fixed size, which is usually determined by the hardware implementation. The dimensions of the multidimensional arrays to be manipulated generally do not align neatly with the burst-size. For example, the size of the array in each dimension is generally not an integer multiple of the burst-size. The internal buffer of the hardware unit may be configured to index data in smaller units than the burst size used in transactions with the memory. That is, the second size may be smaller than the first size. The second size may be one byte, for example.
+[0018] The data may comprise a multidimensional array comprising a plurality of data elements, wherein at least one of the memory reading block and the memory writing block is optionally configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein, when reading or writing a desired segment of the multidimensional array, said at least one block is optionally configured to select the number of iterations in at least one loop, based on a relationship between the size of the desired segment and the first size.
+[0019] Said at least one block may be configured to: determine, based on said relationship, that a discrete burst to be read or written contains extra data, which is additional to the desired segment and which is scheduled to be read or written in a later iteration of at least one of the plurality of loops; and in response, to operate on the extra data in the current iteration according to an operation scheduled for said later iteration. To do this, the number of iterations of at least one loop is modified (in particular, increased), to operate on the extra data. The loop with this modified number of iterations is said to be "aligned" with the burst, or "burst-aligned".
+[0020] The later iteration of the at least one of the plurality of loops may be the next iteration of that loop.
+[0021] Operating on the extra data may mean, in particular, that the final data element in the burst is processed in the current iteration. That is, the operation continues to the end of the burst.
+[0022] The loops of the memory reading block and/or memory writing block can be configured to read (or write) a burst of data from (or to) the memory to operate on desired segments of the multidimensional array. The hardware unit can determine that the burst contains data additional to the desired segment. Since this may potentially be required in a later iteration of at least one of the loops, the hardware unit can manipulate in advance the extra data, during the loop iteration that reads or writes the relevant burst.
+[0023] Operating on the extra data in a discrete burst to be read may comprise writing it to the internal buffer at the same location as it would be written in said later iteration. Operating on the extra data in a discrete burst to be written may comprise reading it from the internal buffer from the same location as it would be read in said later iteration. This operating on extra data is typically not done for the end iteration because it is assumed that, for the end iteration, there is no extra data. Consequently, the modified number of iterations necessary to achieve burst-alignment is an example of a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are not in their end iteration.
+[0024] The data may comprise a multidimensional array comprising a plurality of data elements, wherein the multidimensional array is stored in the memory in a storage format having storage units of a predetermined third size, wherein one or more dimensions of the multidimensional array are not an integer multiple of the third size.
+[0025] Sometimes, it may be desired to store a multidimensional array in a storage format that mandates storage units with specific sizes. The dimensions of the multidimensional array may not match these specific sizes or divide neatly into them. In these circumstances, the endings of the multidimensional array dimensions may not align with a unit of the storage format.
+[0026] At least one of the memory reading block and the memory writing block may be configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein said at least one block is optionally configured to select, for at least one loop of the plurality of nested loops, a different number of iterations when one or more outer loops are in their end iteration, as compared with the number of iterations of said at least one loop when the one or more outer loops are not in their end iteration. This different number of iterations is an example of a "second" number of iterations, as discussed previously above.
+[0027] Optionally, the different number of iterations selected when the one or more outer 20 loops are in their end iteration is smaller than when the one or more outer loops are in other iterations. The smaller number of iterations may be selected to avoid redundant read or write operations beyond the end of the multidimensional array.
+[0028] Optionally, the different number of iterations selected when the one or more outer loops are in their end iteration is larger than when the one or more outer loops are in other iterations. The larger number of iterations may be selected to merge the final two or more iterations of the one or more outer loops. For example, the number of iterations may be enlarged so that, in the second last iteration of an outer loop, the at least one (inner) loop also carries out the operations that it would normally have carried out in the last iteration of the outer loop. In other words, what would have been the second last iteration in fact becomes the last iteration.
+[0029] Each of the memory reading block and the memory writing block may have a respective synchronisation counter, the blocks being configured to communicate their synchronisation counters with each other via the control channel, wherein the hardware unit is configured to maintain synchronisation between the blocks by comparing the synchronisation counters.
+[0030] To maintain synchronisation, the operation of one block may be paused if the difference between the respective synchronisation counters exceeds a predetermined threshold. Each synchronisation counter may be incremented by the respective block in each iteration of a predetermined loop.
+[0031] The comparison between the synchronisation counters may be performed by the memory reading block and/or memory writing block. Alternatively, the control channel may comprise logic circuits to perform this comparison.
+[0032] The data may comprise a multidimensional array comprising a plurality of data elements, wherein each of the memory reading block and the memory writing block is configured to traverse the multidimensional array using a respective plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein the synchronisation counter of the memory reading block may be associated with a first loop of its plurality of loops and the synchronisation counter of the memory writing block may be associated with a second loop of its plurality of loops.
+[0033] The first loop and the second loop may be at the same or different levels of the respective nests of loops.
+[0034] Also provided is a hardware-implemented method of manipulating data stored in a memory, the data comprising a multidimensional array comprising a plurality of data elements, the method comprising: (i) reading the data from the memory and writing the data to the internal buffer; and (ii) reading the data from the internal buffer and writing the data to the memory, wherein at least one of the steps (i) and (ii) is performed using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array.
+[0035] The method may be a method for a hardware unit. The memory may be external to the hardware unit. Synchronisation is preferably maintained between steps (i) and (ii) when writing the data to the internal buffer and reading the data from the internal buffer.
+[0036] Step 00 may begin before step (i) is completed. In particular, step (ii) may begin when step (i) is only partially complete -that is, when only part of the data has been read from the memory and written to the internal buffer.
+[0037] At least one loop of the plurality of nested loops may be configured to iterate a different number of times depending on at least one of: (a) a loop index of at least one other loop of the plurality of nested loops; and (b) a software configurable flag.
+[0038] Each loop of the plurality of loops may be configured to perform a variable number of iterations, the variable number being selected at runtime from a group comprising: a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are not in their end iteration; a second number of iterations to be performed when the one or more outer loops of the plurality of nested loops are in their end iteration; and optionally a third number of iterations to be performed when the software configurable flag is not set.
+[0039] Optionally: the data is read from the memory in discrete bursts; and/or the data is written to the memory in discrete bursts, the discrete bursts having a predetermined first size, wherein the data is written to the internal buffer in discrete units; and/or the data is read from the internal buffer in discrete units, the discrete units having a second size, is wherein the second size is different from the first size.
+[0040] The method may comprise, when reading or writing a desired segment of the multidimensional array from or to the memory, respectively, selecting the number of iterations in at least one loop, based on a relationship between the size of the desired segment and the first size [0041] The method may comprise: determining, based on said relationship, that a discrete burst to be read from the memory or written to the memory contains extra data, which is additional to the desired segment and which is scheduled to be read or written in a later iteration of at least one of the plurality of loops; and in response, operating on the extra data in the current iteration according to an operation scheduled for said later iteration.
+[0042] The multidimensional array may be stored in the memory in a storage format having storage units of a predetermined third size, wherein one or more of the dimensions of the multidimensional array are not an integer multiple of the third size.
+[0043] The method may comprise selecting, for at least one loop of one of the pluralities 30 of loops, a different number of iterations, when one or more outer loops of the plurality are in their end iteration, as compared with the number of iterations of said at least one loop when said one or more outer loops are not in their end iteration.
+[0044] In particular, the different number of iterations may be selected so that redundant (unnecessary) iterations are avoided, in the end iteration of the one or more outer loops.
+[0045] The method may further comprise: maintaining a first synchronisation counter associated with a first loop among the plurality of loops performing step (i), wherein the 5 first synchronisation counter is incremented with each iteration of the first loop; maintaining a second synchronisation counter associated with a second loop among the plurality of loops performing step (ii), wherein the second synchronisation counter is incremented with each iteration of the second loop; comparing a current value of the first synchronisation counter with a current value of the second synchronisation counter; and 10 controlling the progress of step (i) and or step (ii) based on a result of the comparison.
+[0046] If the first synchronisation counter exceeds the second synchronisation counter by more than a predetermined threshold, the method may comprise pausing step (i). If the second synchronisation counter exceeds the first synchronisation counter by more than a predetermined threshold, the method may comprise pausing step (ii).
+is [0047] Also provided is a neural network accelerator system configured to perform a method as summarized above.
+[0048] A hardware unit or neural network accelerator system as summarized above may be embodied in hardware on an integrated circuit.
+[0049] Also provided is a method of manufacturing, using an integrated circuit 20 manufacturing system, a hardware unit or neural network accelerator system as summarized above.
+[0050] Also provided is a method of manufacturing, using an integrated circuit manufacturing system, a hardware unit or neural network accelerator system as summarized above, the method comprising: processing, using a layout processing system, a computer readable description of the hardware unit or neural network accelerator system so as to generate a circuit layout description of an integrated circuit embodying the hardware unit or neural network accelerator system; and manufacturing, using an integrated circuit generation system, the hardware unit or neural network accelerator system according to the circuit layout description.
+[0051] Also provided is computer readable code configured to cause a method as summarized above to be performed when the code is run.
+[0052] Also provided is a computer readable storage medium having encoded thereon the computer readable code.
+[0053] Also provided is an integrated circuit definition dataset that, when processed in an integrated circuit manufacturing system, configures the integrated circuit manufacturing 5 system to manufacture a hardware unit or neural network accelerator system as summarized above.
+[0054] Also provided is a non-transitory computer readable storage medium having stored thereon a computer readable description of a hardware unit or neural network accelerator system as summarized above that, when processed in an integrated circuit is manufacturing system, causes the integrated circuit manufacturing system to manufacture an integrated circuit embodying the hardware unit or neural network accelerator system.
+[0055] Also disclosed is a non-transitory computer readable storage medium having stored thereon a computer readable description of a hardware unit or neural network accelerator system as summarized above, which, when processed in an integrated circuit manufacturing system, causes the integrated circuit manufacturing system to: process, using a layout processing system, the computer readable description of the hardware unit or neural network accelerator system so as to generate a circuit layout description of an integrated circuit embodying the hardware unit or neural network accelerator system; and manufacture, using an integrated circuit generation system, the hardware unit or neural network accelerator system according to the circuit layout description.
+[0056] Also provided is an integrated circuit manufacturing system configured to manufacture a hardware unit or neural network accelerator system as summarized above.
+[0057] Also provided is an integrated circuit manufacturing system comprising: a non-transitory computer readable storage medium having stored thereon a computer readable description of a hardware unit or neural network accelerator system as summarized above; a layout processing system configured to process the computer readable description so as to generate a circuit layout description of an integrated circuit embodying the hardware unit or neural network accelerator system; and an integrated circuit generation system configured to manufacture the hardware unit or neural network accelerator system according to the circuit layout description.
+[0058] The layout processing system may be configured to determine positional information for logical components of a circuit derived from the computer readable description so as to generate the circuit layout description of the integrated circuit embodying the hardware unit or neural network accelerator system [0059] The hardware unit may be embodied in hardware on an integrated circuit. There may be provided a method of manufacturing, at an integrated circuit manufacturing system, a hardware unit. There may be provided an integrated circuit definition dataset that, when processed in an integrated circuit manufacturing system, configures the system to manufacture a hardware unit. There may be provided a non-transitory computer readable storage medium having stored thereon a computer readable description of a hardware unit that, when processed in an integrated circuit manufacturing system, causes 10 the integrated circuit manufacturing system to manufacture an integrated circuit embodying a hardware unit.
+[0060] There may be provided an integrated circuit manufacturing system comprising: a non-transitory computer readable storage medium having stored thereon a computer readable description of the hardware unit; a layout processing system configured to process the computer readable description so as to generate a circuit layout description of an integrated circuit embodying the hardware unit; and an integrated circuit generation system configured to manufacture the hardware unit according to the circuit layout description [0061] There may be provided computer program code for performing any of the methods described herein. There may be provided non-transitory computer readable storage medium having stored thereon computer readable instructions that, when executed at a computer system, cause the computer system to perform any of the methods described herein.
+[0062] The above features may be combined as appropriate, as would be apparent to a 25 skilled person, and may be combined with any of the aspects of the examples described herein.
+BRIEF DESCRIPTION OF THE DRAWINGS
+[0063] Examples will now be described in detail with reference to the accompanying drawings in which: [0064] Figure 1A illustrates a first example of a two-dimensional array being transposed; [0065] Figure 1B illustrates a second example of the array of Figure 1A being transposed; [0066] Figure 2 is a block diagram of a memory manipulation module according to an example; [0067] Figure 3 is a flowchart illustrating a method performed by the memory manipulation module according to an example; [0068] Figure 4 shows a logical arrangement of data in a storage format with storage units of a predetermined size; [0069] Figure 5A illustrates a series of read operations, to read segments of data from an external memory, in order to transform the data to a different form; [0070] Figure 5B shows a logical arrangement of the segments of data after the lc) transformation; [0071] Figure 6 shows a computer system in which a hardware unit according to an example is implemented and [0072] Figure 7 shows an integrated circuit manufacturing system for generating an integrated circuit embodying a hardware unit according to an example.
+[0073] The accompanying drawings illustrate various examples. The skilled person will appreciate that the illustrated element boundaries (e.g., boxes, groups of boxes, or other shapes) in the drawings represent one example of the boundaries. It may be that in some examples, one element may be designed as multiple elements or that multiple elements may be designed as one element. Common reference numerals are used throughout the figures, where appropriate, to indicate similar features.
+DETAILED DESCRIPTION
+[0074] The following description is presented by way of example to enable a person skilled in the art to make and use the invention. The present invention is not limited to the embodiments described herein and various modifications to the disclosed embodiments 25 will be apparent to those skilled in the art.
+[0075] Embodiments will now be described by way of example only.
+[0076] Figures 1A and 1B illustrate examples of manipulating data in a memory. Referring to the left hand side of Figure 1A, a 4x4 array 110 is stored in memory in column-first format. That is, the first four data elements stored in the memory are the data elements of the first column of the array; the second four elements stored in the memory are the data elements of the second column of the array. The upper representation is the two-dimensional representation of the array; the lower representation shows the one-dimensional arrangement of the data elements in memory. The notation "Rn, Cn" (Row n, Column n) alongside the one-dimensional representation indicates the position of each data element in the two-dimensional array. The first data element in the memory is the element at row 0 column 0, the second data element is the element at row 1, column 0, and so on.
+[0077] It is desired to transpose the array 110, such that each row of the original array becomes a column of the transposed array 120 and each column of the original array becomes a row of the transposed array 120. In the top right of Figure 1A, the two-dimensional representation of the transposed array 120 is shown. Below it is the one-dimensional representation of the transposed array (as laid out in the memory). The data elements of the first row 112 of the original array 110 are shown with a diagonal hatched pattern. These data elements will form the first column of the transformed (transposed) array 120.
+[0078] The arrows in the lower part of the diagram indicate one way of moving these elements from the original array 110 to the transposed array 120. As seen in Figure 1A, the transpose operation can be carried out using a stride of 4 in the original array and a stride of 1 in the output (transposed) array. The element at RC), CO is read from the first memory location of the input array. It is written to the first memory location of the output array. The read-pointer moves forward four memory locations (stride = 4). The element at RU, Cl is then read from the fifth memory location. The write-pointer moves forward one memory location (stride = 1). The element from RU, Cl in the input array is written to the second memory location in the output array. This corresponds to R1, CO in the column-first format. The procedure is repeated until all four of the elements of the first row 112 of the input array 110 have been written to the first column 124 of the output array. The whole procedure is then repeated for each of the other three columns of the output array 120 (likewise, the other three rows of the input array 110) until, eventually, the entire output array has been populated.
+[0079] The sequence of operations in the example of Figure 1A is of course not the only possible sequence. Figure 1B shows one of a number of possible alternative sequences. In Figure 1B, the task is the same -namely, to transpose the input array 110 to generate the output array 120. Here, however, a stride of 1 is used to traverse the input array, while a stride of 4 is used to traverse the output array. The element at RU, CO is read from the first memory location of the input array. It is written to the first memory location of the output array. (This is the same first step as in Figure 1A.) The read-pointer then moves forward one memory location (stride = 1). The element at R1, CO in the input array 110 is read from the second memory location. The write-pointer moves forward four memory locations (stride = 4). The element from R1, CO in the input array is written to the fifth memory location in the output array. This corresponds to RO, Cl in the column-first format. The procedure is repeated until all four of the elements of the first column of the input array 110 have been written to the first row of the output array. The whole procedure is then repeated for each of the other three rows of the output array until, eventually, the entire output array has been populated.
+[0080] Although the operation in Figures 1A and 1B has been described above as a transpose-operation, the same sequence of steps might equally be used to convert from a column-first storage format in memory to a row-first storage format.
+[0081] The present inventors have recognised that memory operations like these can place a significant burden on a CPU. According to an example, it is therefore proposed to provide a dedicated hardware unit to handle the manipulation of data in memory. This "memory manipulation module" or MMM can remove burden from the CPU, and can be designed to perform transformations on data efficiently.
+[0082] According to an example, the MMM treats data as a multi-dimensional array that is traversed in a specific way through a set of nested loops with associated strides (jumps between data). Conceptually, each loop is linked to a dimension (rows, columns, planes, groups, etc.) and is configured to iterate a certain number of times related to the dimension it covers. One potentially beneficial feature of the MMM is that it allows a loop to perform a different number of iterations depending on the status of one or more other loops. In particular, depending on whether one or more loops are not in an end iteration, or are in an end iteration, they can affect in different ways how many times another loop iterates. For example, the number of iterations may be modified to align the loop operations with memory read/write bursts, or to avoid wasted read/write operations beyond the end of a data structure. This functionality applies to all loops carrying out the read operations as well as those carrying out the writing operations.
+[0083] One or more software configurable flags are provided. When one of these flags is 30 set, it enables variations in the number of iterations. Every loop can be configured so that it iterates a number of times A, B or C: A is the standard number of iterations. This number of iterations may be performed when no special conditions apply. In particular, this is the number of iterations performed when a software configurable flag is not set.
+-B is the number of iterations it must do to read or write to the end of a full burst.
+This is done when one or more outer loops On the context of nested loops) are not in their end (e.g. last) iteration.
+C is the number of iterations it does when one or more of the outer loops have reached an end (e.g. last) iteration.
+[0084] The idea is that, depending on how the different data dimensions are traversed, loops can vary their number of iterations so that the overall operation (permute, reshape, etc.) is done more efficiently. It is easiest to consider the variation in the number of iterations by imagining strides stepping forwards through the array, from first to last elements. In this case, options B and C make above make a distinction between a loop being in its last iteration or not in its last iteration. However, it should be understood that the approach can also be applied in reverse, stepping backwards through the array. In this case, the key distinction is between the first iteration and iterations other than the first. A generic reference to the "end" iteration will be used herein to encompass both possibilities -that is, the "end" iteration may be the first or last iteration. The fact that the examples may refer to the "last" iteration does not mean that the scope of the present disclosure is limited to this possibility. Note that the numbers B and C are not fixed numbers -they may be different in different iterations, depending on the conditions of one or more outer loops and the relationship between the burst size and the data-dimensions.
+[0085] Figure 2 is a block diagram of a hardware unit (memory manipulation module) 200 according to an example. The MMM is coupled to a memory, external memory 205, via a bus 250. The MMM 200 comprises a memory reading block 220; an internal buffer 210; and a memory writing block 230. A control channel 240 is used to coordinate the operations performed by the memory reading block 220 and the memory writing block 230. Both the memory reading block 220 and the memory writing block 230 are coupled to the bus 250. An output of the memory reading block 220 is coupled to an input of the internal buffer 210. An input of the memory writing block 230 is coupled to an output of the internal buffer 210.
+[0086] Figure 3 is a flowchart illustrating a method performed by the MMM of Figure 2. In step 310, the memory reading block 220 reads data from the external memory 205. In step 320, the memory reading block 220 writes the data (that was read from the external memory 205) to the internal buffer 210. In step 330, the memory writing block 230 reads data from the internal buffer 210; and in step 340, the memory writing block 230 writes the data (that was read from the internal buffer 210) back to the external memory 205.
+[0087] By the combination of operations performed by the memory reading block 220 and the memory writing block 230, the data is transformed. The transformation may occur when moving the data from the memory 205 to the internal buffer 210, or it may occur when moving the data from the internal buffer 210 to the memory 205. In some cases, the transformation may occur in part between the memory 205 and the internal buffer 210, and in part between the internal buffer 210 and the memory 205.
+[0088] Because the memory reading block 220 and the memory writing block 230 are provided as separate hardware blocks, they are able to operate in parallel. That is, the memory reading block 220 can be performing steps 310 and 320 while the memory writing lc) block 230 is performing steps 330 and 340. The control channel 240 provides for communication between the memory reading block 220 and the memory writing block 230, to maintain at least loose synchronisation between the two blocks. Without this synchronisation, race conditions might occur -the memory writing block 230 could attempt to read data from the internal buffer 210 before it has been written to the buffer by is the memory reading block 220; or the memory reading block 220 could overwrite data in the internal buffer 210 before it has been read by the memory writing block 230. The synchronisation via the control channel 240 can avoid this by pausing the operation (i.e. the block) that is "ahead" until the other operation/block has caught up.
+[0089] The data being read from and written to the external memory 205 is a multidimensional array comprising a plurality of data elements (like the two-dimensional example of Figure 1). Each of the memory access blocks (that is, the memory reading block 220 and the memory writing block 230) is configured to traverse the multidimensional array using a set of nested loops. Each loop of the set of nested loops has associated with it a stride between data elements of the multidimensional array. Using the two-dimensional example of Figure 1A, described above, the innermost loop of the memory reading block 220 is stepping through the elements of a row (that is, it iterates over columns). Because the array 110 is stored column-wise in the memory, this inner loop of the memory reading block 220 has a stride of four. The innermost loop of the memory writing block 230 steps through the elements of a column; therefore it has a stride of one.
+[0090] In each block 220, 230, each loop of the set of nested loops iterates multiple times within each iteration of the loops outside it. In the two-dimensional example of Figure 1A, the set of nested loops in each block 220, 230 consists of two loops -an inner loop and an outer loop. The outer loop at the memory reading block 220 iterates over the rows. The outer loop at the memory writing block 230 iterates over the columns.
+[0091] Each loop has a loop index associated with it. The loop index indicates the current iteration of that loop. Each block 220, 230 also has a synchronisation counter associated with at least one of its plurality of loops. The synchronisation counters are associated with the loops at the relevant level to maintain synchronisation. Note that the synchronisation counter of the memory reading block 220 may be associated with a loop at a different level from the synchronisation counter of the memory writing block 230. Typically, synchronisation is done at the first level (that is, the highest! outermost level) for which all the loops outside the synchronisation level have the same meaning and traverse the array in the same manner in both memory access blocks. It is assumed that loops traversing the data in the same manner are inherently synchronised and do not require synchronisation to be controlled via the synchronisation counters. The software can decide the appropriate levels for synchronisation. In some cases, it is possible to synchronise at a lower level (that is, a level having at least one level above/outside it for which the memory reading block and memory writing block do not traverse the array in the same way). Synchronisation at such a level will work provided the synchronisation counters maintain a large enough offset to force sufficient processing to have occurred by whichever memory access block is lagging. Take, for example, a loop of the memory reading block 220 that reads 12 data values, one by one, while a loop of the memory output block 230 writes every fourth value. This is illustrated in Table 1 below. The top row indicates the loop index for the read operations; the bottom row indicates the corresponding loop index for the write operations. Read iteration 11 needs to occur before write operation 2; therefore, to synchronise these loops via a single offset, an offset of at least 9 should be used.
+Table 1: Reading and writing with synchronisation offset 0 1 2 3 4 5 6 7 8 9 10 11 0 1 2 [0092] As indicated in Figure 3, the steps 310 and 320 of reading and writing data, by the memory reading block 22, are performed iteratively, by a set of nested loops. In each iteration, at step 325, at least the loop index of the current loop is incremented. When a given loop completes its final iteration, control is returned to the loop at the next level (that is, the loop outside the current loop), for the next iteration of that loop. When the loop index of the loop that controls synchronisation is incremented, the synchronisation counter is also incremented.
+[0093] Similarly, at the memory writing block 230, the steps 330 and 340 of reading and writing data are performed iteratively by another set of nested loops. In each iteration, in step 345, at least the loop index of the current loop is incremented. When the current loop completes its final iteration, control is returned to the loop at the next lowest (innermost) level, for the next iteration of that loop. For the loop at the level that controls synchronisation, the synchronisation counter of the memory writing block 230 is incremented each time the loop index is incremented.
+[0094] In order to avoid race conditions, the memory reading block 220 compares its synchronisation counter with the synchronisation counter of the memory writing block 230, To before writing the data to the internal buffer 210 in step 320. This is indicated in Figure 4 by step 350. If the synchronisation counter of the memory writing block 230 is too far behind the synchronisation counter of the memory reading block 220, the memory reading block pauses its operation until the synchronisation counter of the memory writing block 230 increases (that is, until the memory writing block 230 "catches up"). Similarly, the memory writing block 230 compares its synchronisation counter with the synchronisation counter of the memory reading block 220 before reading data from the internal buffer 210 in step 330. If the synchronisation counter of the memory reading block 220 is too far behind the synchronisation counter of the memory writing block 230, the memory writing block pauses its operation until the synchronisation counter of the memory reading block 220 increases (that is, until the memory reading block 220 "catches up"). Whether one block is "too far behind" the other depends on the offset between the synchronisation counters, which in turn depends on the operation being performed. It may also depend on the size of the internal buffer. It is therefore not a fixed number of iterations but varies on a case-by-case basis.
+[0095] As mentioned above, one or more loops of the plurality of nested loops of each block 220, 230 may be configured to perform a different number of iterations depending on the loop index of at least one other loop. An example of this will now be described with reference to Figure 4.
+[0096] Figure 4 schematically illustrates data stored in the memory 205 in a storage format with storage units of a predetermined size. In particular, the storage format comprises H=5 lines, with L=3 three groups in each line (Group 0, Group 1, Group 2), and with N=10 values in each group. The data does not completely fill this storage format. The final line contains only two groups, the latter of which contains only M=5 (instead of N=10) values.
+[0097] In order to read the data from the memory, the memory reading block 220 implements the following set of three nested loops: for line in H{ for group in L{ for value in N{ read value [0098] In a basic implementation, the innermost loop (over values N) would always iterate 10 times and the middle loop (over groups L) would always iterate three times. However, this would result in redundant read operations, reading from groups of values beyond the end of the multidimensional array. (The logical locations of these potential redundant read operations are denoted by dashed lines in Figure 4.) According to the present example, the innermost loop and the middle loop are cut short, in the final iteration of the outermost loop, to avoid these redundant read operations. In particular, when the outermost loop (over lines H) is in its final iteration (that is, when processing the last line), the middle loop (over groups L) is set to iterate only 2 times, instead of 3 times. When the outermost loop is in its final iteration and the middle loop is in its final iteration, the innermost loop (over values) is set to iterate M=5 times instead of 10 times On contrast to N). This ensures that no redundant read operations are performed. In this example, the operation of the middle loop (over groups L) is controlled by the outermost loop (over lines H). And the operation of the innermost loop (over values) is controlled by a combination of the outermost loop and the middle loop. This shows one useful example of how the ability to adapt the number of iterations can improve the efficiency of the system.
+[0099] Although the above example of Figure 4 was presented in terms of read operations performed by the memory reading block 220, it will be understood that the same principle applies to write operations performed the memory writing block 230.
+[00100] The ability to modify the number of iterations in a loop can also be useful in other circumstances. Figure 5 illustrates an example in which it is desired to reshape lines of data into a set of rectangular arrays. Figure 5A shows the original lines of data stored in the memory 205. The first line (Line 1) and the third line (Line 3) are shown without shading; the second line (Line 2) is shown shaded in grey for ease of distinction. Figure 5B shows the logical representation of the reshaped data populating the rectangular arrays (indicated by dotted lines). This is the logical representation of the data in the internal buffer; however, the data is generally not arranged in the buffer in this exact way, in practice. The internal buffer is constantly being reused -the memory writing block writes out to the external memory the data that has already been processed, and the memory reading block then (over-)writes fresh data into the internal buffer in its place. For the purposes of this example, it is assumed that the data is read from the memory 205 in discrete bursts, with each burst consisting of 128 values. The data is written to the internal buffer in discrete units. In this example, the discrete units consist of one value. It is also assumed that the data is being rearranged into rectangles with a height of 128 values (that is 128 values per column). However, the number of data values in each line is not an integer multiple of 128. This means that, although the first column of the first rectangle is aligned with a 128-value burst, subsequent columns are not aligned with bursts.
+[00101] In this example, there are three loops in the memory reading block 220. An outermost loop iterates over the position within each line; an intermediate loop iterates over the different lines; and an innermost loop iterates over the individual data values. In is each iteration of the innermost loop, a burst of data can be read Of required) and a data value is written to the internal buffer 210.
+[00102] The first task is to perform the first iteration of the intermediate loop in the first iteration of the outermost loop. In the example, this will involve128 iterations of the innermost loop. To do this, in a first read operation ("Read 1"), in the first iteration of the innermost loop, the memory reading block 220 reads 310 a segment consisting of the first 128 values from Line 1, in one burst (see Figure 5A). The first value is written 320 to the internal buffer 210 in the first iteration of the innermost loop. In the remaining 127 iterations of the innermost loop, the other 127 values in this segment are written 320 to the internal buffer 210, to populate the first column of the top rectangle (Figure 5B). Note that, in this example, no read operations are required in the latter 127 iterations of the innermost loop, because all 128 values have already been obtained in the single read operation in the first iteration. In Figure 5B, the number "1" denotes the data that was read in Read 1. The next task (second iteration of the intermediate loop) is to begin populating the second column of the top rectangle with data from Line 2. However, the start of Line 2 is not aligned with a memory-read burst. Consequently, two read operations must be performed in order to bring the first 128 values of Line 2 into the buffer 210. Accordingly, in the second read operation ("Read 2"), the memory reading block 220 reads 310 a burst of data that includes the start of Line 2. This burst includes the desired segment 2B at the start of Line 2, as well as some unwanted data values in segment 2A, which are discarded. (These discarded data values are denoted by the letter "X" in Figure 5A.) The values of the desired segment 2B (that is, the values other than those discarded X) are written 320 to the buffer 310 at the top of the second column of the top rectangle. Discarding the unwanted data values involves starting the innermost loop only at the start of the segment 2B, following Read 2.
+[00103] To read the remainder of the first 128 data values in Line 2 (to complete the second iteration of the intermediate loop), the memory reading block 220, in a third read operation ("Read 3"), in a later iteration of the innermost loop, reads the next burst of data from the memory 205. This includes a desired segment of values 3A (the remainder of the first 128 values of the second line). However, because of the lack of alignment between bursts and columns, it also contains extra data values (denoted by the letter "E") in a segment 33. In a basic implementation, these extra values E would be discarded. However, it would be beneficial to retain them, because they will be needed in a subsequent iteration, to populate a subsequent rectangle in the reshaped data (see the middle rectangle in Figure 53).
+[00104] According to the present example, the memory reading block 220 writes 320 the extra data E to the buffer 210, in the correct location -that is, in the location where it would be placed in the later iteration. This involves modifying the number of iterations of the innermost loop at the memory reading block 220, to increase the number of iterations that write values to the buffer 210. Instead of just writing segments 2B+3A to the buffer (which would be all that is required to write the block that this iteration of the intermediate loop is concerned with) the memory reading block writes segments 23+3A+3B.
+[00105] At this point, the second column in the first (top) rectangle has been populated (see Figure 5B). Additionally, part of the second column of the second (middle) rectangle has been populated with the segment 3B. The example proceeds to populate the third column of the first rectangle, in the third iteration of the intermediate loop. This again requires two bursts to be read, because the start of the third line does not align with a data burst in the memory 205. In Read 4, the memory reading block 220 reads a burst of data containing a desired segment 4B at the start of Line 3. This data burst also includes several unwanted values X, in segment 4A, which are discarded accordingly. The segment 4B is written to the internal buffer 210 at the top of the third column. Read 5 reads the rest of the first 128 values of Line 3 (in segment 5A), together with extra values E On segment 5B). Just as for Line 2, the memory reading block 220 writes to the internal buffer 210 all of the values that were read. That is, it increases the number of iterations of the innermost loop beyond 128, in order to write segment 5B in addition to segments 4B and 5A. The segment 5A populates the remainder of the third column in the first (top) rectangle. The segment 53 populates the top of the third column in the second (middle) rectangle. The method proceeds with further iterations of the intermediate loop, until the first part of every line has been read (populating the rest of the dashed top rectangle in the process).
+[00106] When every column of the first (top) rectangle has been populated, the first iteration of the outermost loop is complete. The method proceeds to the second iteration of the outermost loop, in which the memory reading block 220 proceeds to populate the second (middle) rectangle. In fact, the system detects that the third (bottom) rectangle is smaller than the burst size and, in response, the processing of the second and third rectangles is merged into the second iteration of the outermost loop. In other words, the second iteration of the outermost loop will also be the last iteration, and the number of iterations of the innermost loop is adapted (in particular, increased) to complete the second and third rectangles. The detection of this condition (that the height of the third rectangle is smaller than the burst size) can be handled in advance by software controlling the hardware unit. Alternatively, it can be handled by the hardware unit itself. The first read operation for the second rectangle is denoted "Read N" in Figure 5A. The memory reading block 220 is now in the first iteration of the intermediate loop On the second iteration of the outermost loop). Read N reads 310 the second set of 128 values from the first line in the memory 205. This set of values aligns with a single burst of data readable from memory 205, so no special treatment is needed. All 128 values are simply written 320 to the first column of the second rectangle in the internal buffer 210 On the first 128 iterations of the innermost loop). The iterations of the innermost loop then continue with Read N+1 and the writing of its data values to the buffer in the third (bottom) rectangle. Next, in the second iteration of the intermediate loop, the memory reading block 220 wishes to read the remainder of Line 2, to populate the second column of the second (middle) rectangle and third (bottom) rectangle. However, thanks to the storage of the extra data values E that were read in Read 3, the top of this column has already been populated when processing the first rectangle. Consequently, all that remains is to read the remaining data values for this column, in Read N+2. Just as in the first iteration of the intermediate loop, the iterations of the innermost loop continue until the relevant column of the third rectangle has been populated. There are some additional data values that were read in Read N+2, beyond the end of the second line, which are discarded. (As shown in the diagrams, these actually correspond to the start of the third line.) [00107] Next, in the third iteration of the intermediate loop (still within the second iteration of the outermost loop) the memory reading block 220 wishes to populate the third column 35 of the second (middle) rectangle and third (bottom rectangle). This was already partly populated by segment 5B, following Read 5. Therefore, the first read operation needed is Read N+3. Once this has been written to the buffer (in a number of iterations of the innermost loop), the memory reading block performs Read N+4 On a subsequent iteration of the innermost loop). Read N+4 reads a burst containing the final part of Line 3, which is duly written to the third rectangle. This is the end of the third iteration of the intermediate loop. The method continues with further iterations of the intermediate loop, until the relevant part of every line has been read, and both the second (middle) rectangle and the third (bottom) rectangle are full.
+[00108] It may be noticed, in Figure 5A, that Read N+1 duplicates Read 2. The desired segment of data in Read N+1 corresponds to the values X that were discarded after Read To 2. In principle, the memory reading block 220 could have stored these values in the internal buffer 210 after Read 2. However, in the present example, the MMM is configured only to store additional values that will be needed in the next iteration (next rectangle) and not to store additional values that will be needed in much later iterations. This could be, for example, because the internal buffer is likely to run out of space if it attempts to store data is for further, much later iterations. Limiting the storage of additional data in this way has also been found to provide a good compromise between the desire to avoid repeated read operations while also avoiding excessive complexity in the design.
+[00109] The same applies with respect to Read N+2 and Read 4. The desired segment of data in Read N+2 corresponds to the discarded values X in Read 4. In principle, it may be possible to store these values in the internal buffer 210, following Read 4, rather than discarding them. However, this adds extra complexity. The present example therefore only stores extra data at the end of a burst; it discards "extra" data at the start of a burst. Other examples may choose to store extra data at the start of a burst.
+[00110] Note also that, after Read N+1, Read N+2 and Read N+4, the memory reading 25 block 220 does not need to write the full burst of data read from the memory to the internal buffer 210. The desired segment is smaller than the burst size, because the third rectangle is not completely filled.
+[00111] As illustrated in this example, by reducing redundant read operations, the memory reading block 220 can increase the effective bandwidth to the external memory 30 205. It can help to reduce power consumption and execution time, for a given manipulation of a multidimensional array in memory. Also, by eliminating unnecessary/redundant write operations to the internal buffer 210, the memory reading block 220 can potentially contribute to a further reduction in power consumption and/or execution time.
+[00112] It will be appreciated that the example is simplified by virtue of the burst size and the rectangular array height being the same value. For example, if the array height were less than the burst size, there would be more instances of extending a read to the end of a burst (i.e. type B operations in the list of alternatives presented earlier).
+[00113] The storage! processing of additional data in a given iteration, according to the present example, differs from other strategies such as caching of data. Caching data involves providing additional storage. This additional storage and the logic needed to manage it can take up considerable area in an IC design. The use of a cache typically increases latency during read operations, and does not assist with write operations (unlike the present approach, which can be applied equally to reading and writing). Unlike a cache, the approach of the present example places the extra elements in their correct place in the internal buffer 210, according to the current stride and/or data transformation being performed.
+[00114] Once again, although the example of Figure 5 above refers to the memory reading block 220, the same principles can also be applied to the memory writing block 230. At the memory writing block 230, by reading extra data values E from the internal buffer 210 in a current iteration, in order to process data in advance for a later iteration, it is possible for the memory writing block to form and write complete data bursts. Writing complete data bursts may be particularly beneficial as it can avoid the need for write masking. Write masking is necessary, in many memory architectures, when writing a partial data burst. The write masking avoids unintended overwriting of data values in the memory (that is, it avoids overwriting of data values other than those of the intended partial data burst). Write masking may be a slow! costly process, in many memory architectures. Therefore, processing the extra data in the current iteration at the memory writing block 230 can particularly improve speed of execution and increase memory bandwidth, as well as saving power, in many implementations.
+[00115] The size of the internal buffer 210 can be selected according to the architecture and application. In one example, the inventors have found that an internal buffer of 32 KB works well when the memory reads/writes data in 128 B bursts. That is, the internal buffer is 256 times the burst size. It is advantageous that the buffer is twice the square of the burst size On bytes), as this allows for a double buffer of a region that can be written in one dimension and read in the other.
+[00116] The MMM architecture of the above example, comprising an internal buffer between a memory reading block and a memory writing block, has been found to be particularly advantageous for manipulating large arrays / tensors of data. Multidimensional arrays that are larger than the size of the internal buffer 210 can be handled by continued looping, reusing (that is, overwriting) the internal buffer repeatedly. The synchronisation between the blocks 220 and 230 ensures that no data is overwritten while it is still needed by the memory writing block 230. In this way, there is no need to limit the size of the multidimensional array to be processed.
+[00117] The MMM is flexible, in that it can carry out a variety of typically desired manipulations, by reconfiguring the plurality of nested loops in the memory reading block 220 and memory writing block 230. At the same time, it removes burden from the CPU to perform the most common manipulations.
+[00118] Figure 6 shows a computer system in which a hardware unit as described herein may be implemented. The computer system comprises a CPU 902, a GPU 904, a memory 906 and other devices 914, such as a display 916, speakers 918 and a camera 919. A processing block 910 (corresponding to MMM 200) is implemented in the computer system. In other examples, the processing block 910 may be implemented on the CPU 902. The components of the computer system can communicate with each other via a communications bus 920 (corresponding to bus 250). A store 912 (corresponding to external memory 205) is implemented as part of the memory 906.
+[00119] While Figure 6 illustrates one implementation of a computer system, it will be understood that a similar block diagram could be drawn for an artificial intelligence accelerator system (alternatively referred to as a neural network accelerator system) -for example, by replacing either the CPU 902 or the GPU 904 with a Neural Network Accelerator (NNA), or by adding the NNA as an additional unit. In such cases, the processing block 910 may be implemented in the NNA.
+[00120] The hardware unit 200 of Figure 2 is shown as comprising a number of functional blocks. This is schematic only and is not intended to define a strict division between different logic elements of such entities. Each functional block may be provided in any suitable manner. It is to be understood that intermediate values described herein as being formed by a hardware unit need not be physically generated by the hardware unit at any point and may merely represent logical values which conveniently describe the processing performed by the hardware unit between its input and output.
+[00121] The hardware units described herein may be embodied in hardware on an integrated circuit. The hardware units described herein may be configured to perform any of the methods described herein. Generally, any of the functions, methods, techniques or components described above can be implemented in software, firmware, hardware (e.g., fixed logic circuitry), or any combination thereof. The terms "module," "functionality," "component", "element", "unit", "block" and "logic" may be used herein to generally represent software, firmware, hardware, or any combination thereof. In the case of a software implementation, the module, functionality, component, element, unit, block or logic represents program code that performs the specified tasks when executed on a processor. The algorithms and methods described herein could be performed by one or more processors executing code that causes the processor(s) to perform the algorithms/methods. Examples of a computer-readable storage medium include a random-access memory (RAM), read-only memory (ROM), an optical disc, flash memory, hard disk memory, and other memory devices that may use magnetic, optical, and other techniques to store instructions or other data and that can be accessed by a machine.
+[00122] The terms computer program code and computer readable instructions as used herein refer to any kind of executable code for processors, including code expressed in a machine language, an interpreted language or a scripting language. Executable code is includes binary code, machine code, bytecode, code defining an integrated circuit (such as a hardware description language or netlist), and code expressed in a programming language code such as C, Java or OpenCL. Executable code may be, for example, any kind of software, firmware, script, module or library which, when suitably executed, processed, interpreted, compiled, executed at a virtual machine or other software environment, cause a processor of the computer system at which the executable code is supported to perform the tasks specified by the code.
+[00123] A processor, computer, or computer system may be any kind of device, machine or dedicated circuit, or collection or portion thereof, with processing capability such that it can execute instructions. A processor may be any kind of general purpose or dedicated processor, such as a CPU, GPU, NNA, System-on-chip, state machine, media processor, an application-specific integrated circuit (ASIC), a programmable logic array, a field-programmable gate array (FPGA), or the like. A computer or computer system may comprise one or more processors.
+[00124] It is also intended to encompass software which defines a configuration of hardware as described herein, such as HDL (hardware description language) software, as is used for designing integrated circuits, or for configuring programmable chips, to carry out desired functions. That is, there may be provided a computer readable storage medium having encoded thereon computer readable program code in the form of an integrated circuit definition dataset that when processed (i.e. run) in an integrated circuit manufacturing system configures the system to manufacture a hardware unit configured to perform any of the methods described herein, or to manufacture a hardware unit comprising any apparatus described herein. An integrated circuit definition dataset may be, for example, an integrated circuit description.
+[00125] Therefore, there may be provided a method of manufacturing, at an integrated circuit manufacturing system, a hardware unit as described herein. Furthermore, there may be provided an integrated circuit definition dataset that, when processed in an integrated circuit manufacturing system, causes the method of manufacturing a hardware unit to be performed.
+[00126] An integrated circuit definition dataset may be in the form of computer code, for is example as a netlist, code for configuring a programmable chip, as a hardware description language defining hardware suitable for manufacture in an integrated circuit at any level, including as register transfer level (RTL) code, as high-level circuit representations such as Verilog or VHDL, and as low-level circuit representations such as OASIS (RIM) and GDSII. Higher level representations which logically define hardware suitable for manufacture in an integrated circuit (such as RTL) may be processed at a computer system configured for generating a manufacturing definition of an integrated circuit in the context of a software environment comprising definitions of circuit elements and rules for combining those elements in order to generate the manufacturing definition of an integrated circuit so defined by the representation. As is typically the case with software executing at a computer system so as to define a machine, one or more intermediate user steps (e.g. providing commands, variables etc.) may be required in order for a computer system configured for generating a manufacturing definition of an integrated circuit to execute code defining an integrated circuit so as to generate the manufacturing definition of that integrated circuit.
+[00127] An example of processing an integrated circuit definition dataset at an integrated circuit manufacturing system so as to configure the system to manufacture a hardware unit will now be described with respect to Figure 7.
+[00128] Figure 7 shows an example of an integrated circuit (IC) manufacturing system 1002 which is configured to manufacture a hardware unit as described in any of the examples herein. In particular, the IC manufacturing system 1002 comprises a layout processing system 1004 and an integrated circuit generation system 1006. The IC manufacturing system 1002 is configured to receive an IC definition dataset (e.g. defining a hardware unit as described in any of the examples herein), process the IC definition dataset, and generate an IC according to the IC definition dataset (e.g. which embodies a hardware unit as described in any of the examples herein). The processing of the IC definition dataset configures the IC manufacturing system 1002 to manufacture an integrated circuit embodying a hardware unit as described in any of the examples herein.
+[00129] The layout processing system 1004 is configured to receive and process the IC definition dataset to determine a circuit layout. Methods of determining a circuit layout from an IC definition dataset are known in the art, and for example may involve synthesising RTL code to determine a gate level representation of a circuit to be generated, e.g. in terms of logical components (e.g. NAND, NOR, AND, OR, MUX and FLIP-FLOP components). A circuit layout can be determined from the gate level representation of the circuit by determining positional information for the logical components. This may be done automatically or with user involvement in order to optimise the circuit layout. When the layout processing system 1004 has determined the circuit layout it may output a circuit layout definition to the IC generation system 1006. A circuit layout definition may be, for example, a circuit layout description.
+[00130] The IC generation system 1006 generates an IC according to the circuit layout definition, as is known in the art. For example, the IC generation system 1006 may implement a semiconductor device fabrication process to generate the IC, which may involve a multiple-step sequence of photo lithographic and chemical processing steps during which electronic circuits are gradually created on a wafer made of semiconducting material. The circuit layout definition may be in the form of a mask which can be used in a lithographic process for generating an IC according to the circuit definition. Alternatively, the circuit layout definition provided to the IC generation system 1006 may be in the form of computer-readable code which the IC generation system 1006 can use to form a suitable mask for use in generating an IC.
+[00131] The different processes performed by the IC manufacturing system 1002 may be implemented all in one location, e.g. by one party. Alternatively, the IC manufacturing system 1002 may be a distributed system such that some of the processes may be performed at different locations, and may be performed by different parties. For example, some of the stages of: (i) synthesising RTL code representing the IC definition dataset to form a gate level representation of a circuit to be generated, (ii) generating a circuit layout based on the gate level representation, (iii) forming a mask in accordance with the circuit layout, and (iv) fabricating an integrated circuit using the mask, may be performed in different locations and/or by different parties.
+[00132] In other examples, processing of the integrated circuit definition dataset at an integrated circuit manufacturing system may configure the system to manufacture a 35 hardware unit without the IC definition dataset being processed so as to determine a circuit layout. For instance, an integrated circuit definition dataset may define the configuration of a reconfigurable processor, such as an FPGA, and the processing of that dataset may configure an IC manufacturing system to generate a reconfigurable processor having that defined configuration (e.g. by loading configuration data to the FPGA).
+[00133] In some embodiments, an integrated circuit manufacturing definition dataset, when processed in an integrated circuit manufacturing system, may cause an integrated circuit manufacturing system to generate a device as described herein. For example, the configuration of an integrated circuit manufacturing system in the manner described above To with respect to Figure 7 by an integrated circuit manufacturing definition dataset may cause a device as described herein to be manufactured.
+[00134] In some examples, an integrated circuit definition dataset could include software which runs on hardware defined at the dataset or in combination with hardware defined at the dataset. In the example shown in Figure 7, the IC generation system may further be configured by an integrated circuit definition dataset to, on manufacturing an integrated circuit, load firmware onto that integrated circuit in accordance with program code defined at the integrated circuit definition dataset or otherwise provide program code with the integrated circuit for use with the integrated circuit.
+[00135] The implementation of concepts set forth in this application in devices, apparatus, modules, and/or systems (as well as in methods implemented herein) may give rise to performance improvements when compared with known implementations. The performance improvements may include one or more of increased computational performance, reduced latency, increased throughput, and/or reduced power consumption. During manufacture of such devices, apparatus, modules, and systems (e.g. in integrated circuits) performance improvements can be traded-off against the physical implementation, thereby improving the method of manufacture. For example, a performance improvement may be traded against layout area, thereby matching the performance of a known implementation but using less silicon. This may be done, for example, by reusing functional blocks in a serialised fashion or sharing functional blocks between elements of the devices, apparatus, modules and/or systems. Conversely, concepts set forth in this application that give rise to improvements in the physical implementation of the devices, apparatus, modules, and systems (such as reduced silicon area) may be traded for improved performance. This may be done, for example, by manufacturing multiple instances of a module within a predefined area budget.
+[00136] The applicant hereby discloses in isolation each individual feature described herein and any combination of two or more such features, to the extent that such features or combinations are capable of being carried out based on the present specification as a whole in the light of the common general knowledge of a person skilled in the art, irrespective of whether such features or combinations of features solve any problems disclosed herein. In view of the foregoing description it will be evident to a person skilled in the art that various modifications may be made within the scope of the invention.
+[00137] The following aspects are disclosed: 1. A hardware unit (200) for manipulating data stored in a memory (205), the is hardware unit comprising: an internal buffer (210); a memory reading block (220), configured to read (310) the data from the memory and write (320) the data to the internal buffer (200); a memory writing block (230), configured to read (330) the data from the internal 15 buffer (210) and write (340) the data to the memory (205); and a control channel (240) between the memory reading block (220) and the memory writing block (230), wherein the memory reading block and the memory writing block are configured to communicate via the control channel (240) to maintain synchronisation between them when writing (320) the data to the internal buffer and reading (330) the data from the internal buffer, respectively.
+2. The hardware unit (200) of aspect 1, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein at least one of the memory reading block (220) and the memory writing block (230) is configured to traverse 25 the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array.
+3. The hardware unit (200) of aspect 2, wherein at least one loop of the plurality of nested loops is configured to iterate a different number of times depending on at least one 30 of: (a) a loop index of at least one other loop of the plurality of nested loops; and (b) a software configurable flag.
+4. The hardware unit (200) of aspect 2 or aspect 3, wherein each loop of the plurality of loops is configured to perform a variable number of iterations, the variable number being selected at runtime from a group comprising: a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are not in their end iteration; and a second number of iterations to be performed when the one or more outer loops of the plurality of nested loops are in their end iteration.
+5. The hardware unit (200) of any one of the preceding aspects, wherein the memory reading block (220) is configured to read (310) the data from the memory (205) in discrete bursts and/or the memory writing block (230) is configured to write (340) the data to the memory (205) in discrete bursts, the discrete bursts having a predetermined first size, wherein the memory reading block (220) is configured to write (320) the data to the internal buffer (210) in discrete units and/or the memory writing block (230) is configured to read (330) the data from the internal buffer (210) in discrete units, the discrete units having a second size, wherein the second size is different from the first size.
+6. The hardware unit (200) of aspect 5, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein at least one of the memory reading block (220) and the memory writing block (230) is configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated 20 with it a corresponding stride between data elements of the multidimensional array, wherein, when reading or writing a desired segment of the multidimensional array, said at least one block is configured to select the number of iterations in at least one loop, based on a relationship between the size of the desired segment and the first size.
+7. The hardware unit (200) of aspect 6, wherein said at least one block is configured to: determine, based on said relationship, that a discrete burst to be read (310) or written (340) contains extra data, which is additional to the desired segment and which is scheduled to be read or written in a later iteration of at least one of the plurality of loops; 30 and in response, to operate on the extra data in the current iteration according to an operation scheduled for said later iteration.
+8. The hardware unit (200) of any one of the preceding aspects, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein the multidimensional array is stored in the memory (205) in a storage format having storage units of a predetermined third size, wherein one or more dimensions of the multidimensional array are not an integer multiple of the third size.
+9. The hardware unit of aspect 8, wherein at least one of the memory reading block (220) and the memory writing block (230) is configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein said at least one block (220, 230) is configured to select, for at least one 10 loop of the plurality of nested loops, a different number of iterations when one or more outer loops are in their end iteration, as compared with the number of iterations of said at least one loop when the one or more outer loops are not in their end iteration.
+10. The hardware unit (200) of any one of the preceding aspects, wherein each of the 15 memory reading block (220) and the memory writing block (230) has a respective synchronisation counter, the blocks (220, 230) being configured to communicate their synchronisation counters with each other via the control channel (240), wherein the hardware unit (200) is configured to maintain synchronisation between 20 the blocks by comparing the synchronisation counters.
+11. The hardware unit (200) of aspect 10, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein each of the memory reading block (220) and the memory writing block (230) is configured to traverse 25 the multidimensional array using a respective plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein the synchronisation counter of the memory reading block (220) is associated with a first loop of its plurality of loops and the synchronisation counter of the 30 memory writing block (230) is associated with a second loop of its plurality of loops.
+12. A hardware-implemented method of manipulating data stored in a memory, the data comprising a multidimensional array comprising a plurality of data elements, the method comprising: (i) reading (310) the data from the memory and writing (320) the data to the internal buffer; and 00 reading (330) the data from the internal buffer and writing (340) the data to the memory, wherein at least one of the steps (i) and (ii) is performed using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array.
+13. The method of aspect 12, wherein at least one loop of the plurality of nested loops is configured to iterate a different number of times depending on at least one of: (a) a loop index of at least one other loop of the plurality of nested loops; and (b) a software configurable flag.
+14. The method of aspect 12 or aspect 13, wherein each loop of the plurality of loops is configured to perform a variable number of iterations, the variable number being selected at runtime from a group comprising: a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are in their first iteration; a second number of iterations to be performed when the one or more outer loops of the plurality of nested loops are in their end iteration.
+15. The method of any one of aspects 12 to 14, wherein: the data is read (310) from the memory in discrete bursts, and/or the data is written (340) to the memory in discrete bursts, the discrete bursts having a predetermined first size; wherein the data is written (320) to the internal buffer in discrete units, and/or the 25 data is read (330) from the internal buffer in discrete units, the discrete units having a second size; and wherein the second size is different from the first size.
+16. The method of any one of aspects 12 to 15, comprising, when reading (310) or 30 writing (340) a desired segment of the multidimensional array from or to the memory, respectively, selecting the number of iterations in at least one loop, based on a relationship between the size of the desired segment and the first size 17. The method of aspect 16, comprising: determining, based on said relationship, that a discrete burst to be read (310) from the memory or written (340) to the memory contains extra data, which is additional to the desired segment and which is scheduled to be read or written in a later iteration of at least one of the plurality of loops; and in response, operating on the extra data in the current iteration according to an operation scheduled for said later iteration.
+18. The method of any one of aspects 12 to 17, wherein the multidimensional array is stored in the memory in a storage format having storage units of a predetermined third size, wherein one or more of the dimensions of the multidimensional array are not an integer multiple of the third size.
+19. The method of aspect 18, comprising selecting, for at least one loop of one of the pluralities of loops, a different number of iterations, when one or more outer loops of the plurality are in their end iteration, as compared with the number of iterations of said at least one loop when said one or more outer loops are not in their end iteration.
+20. The method of any one of aspects 12 to 19, further comprising: maintaining a first synchronisation counter associated with a first loop among the plurality of loops performing step (i), wherein the first synchronisation counter is incremented (325) with each iteration of the first loop; maintaining a second synchronisation counter associated with a second loop among the plurality of loops performing step 00, wherein the second synchronisation counter is incremented (345) with each iteration of the second loop; comparing (350) a current value of the first synchronisation counter with a current value of the second synchronisation counter; and controlling the progress of step (i) and or step (ii) based on a result of the comparison.
+21. A neural network accelerator system configured to perform the method of any of aspects 12 to 20.
+22. The hardware unit of any one of aspects 1 to 11 or the neural network accelerator system of aspect 21, embodied in hardware on an integrated circuit.
+23. A method of manufacturing, using an integrated circuit manufacturing system, the hardware unit or neural network accelerator system of aspect 22.
+24. Computer readable code configured to cause the method of any of aspects 12 to 20 to be performed when the code is run.
+25. A computer readable storage medium having encoded thereon the computer readable code of aspect 24 26. An integrated circuit definition dataset that, when processed in an integrated circuit manufacturing system, configures the integrated circuit manufacturing system to manufacture a hardware unit or neural network accelerator system according to aspect 10 22.
+27. A non-transitory computer readable storage medium having stored thereon a computer readable description of a hardware unit or neural network accelerator system according to aspect 22 that, when processed in an integrated circuit manufacturing system, causes the integrated circuit manufacturing system to manufacture an integrated circuit embodying the hardware unit or neural network accelerator system.
+28. An integrated circuit manufacturing system configured to manufacture a hardware unit or neural network accelerator system according to aspect 22.
+Claims (
+25
+)
+CLAIMS1. A hardware unit (200) for manipulating data stored in a memory (205), the hardware unit comprising: an internal buffer (210); a memory reading block (220), configured to read (310) the data from the memory and write (320) the data to the intemal buffer (200); a memory writing block (230), configured to read (330) the data from the internal buffer (210) and write (340) the data to the memory (205); and a control channel (240) between the memory reading block (220) and the memory writing block (230), wherein the memory reading block and the memory writing block are configured to communicate via the control channel (240) to maintain synchronisation between them when writing (320) the data to the internal buffer and reading (330) the data from the internal buffer, respectively.
+2. The hardware unit (200) of claim 1, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein at least one of the memory reading block (220) and the memory writing block (230) is configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array.
+3. The hardware unit (200) of claim 2, wherein at least one loop of the plurality of nested loops is configured to iterate a different number of times depending on a software configurable flag
+4. The hardware unit (200) of claim 2 or claim 3, wherein each loop of the plurality of loops is configured to perform a variable number of iterations, the variable number being selected at runtime from a group comprising: a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are not in their end iteration; and a second number of iterations to be performed when the one or more outer loops of the plurality of nested loops are in their end iteration.
+5. The hardware unit (200) of any one of the preceding claims, wherein the memory 35 reading block (220) is configured to read (310) the data from the memory (205) in discrete bursts and/or the memory writing block (230) is configured to write (340) the data to the memory (205) in discrete bursts, the discrete bursts having a predetermined first size, wherein the memory reading block (220) is configured to write (320) the data to the internal buffer (210) in discrete units and/or the memory writing block (230) is configured to read (330) the data from the internal buffer (210) in discrete units, the discrete units having a second size, wherein the second size is different from the first size.
+6. The hardware unit (200) of claim 5, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein at least one of the memory reading block (220) and the memory writing block (230) is configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein, when reading or writing a desired segment of the multidimensional array, said at least one block is configured to select the number of iterations in at least one loop, based on a relationship between the size of the desired segment and the first size.
+7. The hardware unit (200) of claim 6, wherein said at least one block is configured to: determine, based on said relationship, that a discrete burst to be read (310) or written (340) contains extra data, which is additional to the desired segment and which is 20 scheduled to be read or written in a later iteration of at least one of the plurality of loops; and in response, to operate on the extra data in the current iteration according to an operation scheduled for said later iteration.
+8. The hardware unit (200) of any one of the preceding claims, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein the multidimensional array is stored in the memory (205) in a storage format having storage units of a predetermined third size, wherein one or more dimensions of the multidimensional array are not an integer multiple of the third size.
+9. The hardware unit of claim 8, wherein at least one of the memory reading block (220) and the memory writing block (230) is configured to traverse the multidimensional array using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein said at least one block (220, 230) is configured to select, for at least one loop of the plurality of nested loops, a different number of iterations when one or more outer loops are in their end iteration, as compared with the number of iterations of said at least one loop when the one or more outer loops are not in their end iteration.
+10. The hardware unit (200) of any one of the preceding claims, wherein each of the memory reading block (220) and the memory writing block (230) has a respective synchronisation counter, the blocks (220, 230) being configured to communicate their synchronisation counters with each other via the control channel (240), wherein the hardware unit (200) is configured to maintain synchronisation between 10 the blocks by comparing the synchronisation counters.
+11. The hardware unit (200) of claim 10, wherein the data comprises a multidimensional array comprising a plurality of data elements, wherein each of the memory reading block (220) and the memory writing block (230) is configured to traverse 15 the multidimensional array using a respective plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, wherein the synchronisation counter of the memory reading block (220) is associated with a first loop of its plurality of loops and the synchronisation counter of the 20 memory writing block (230) is associated with a second loop of its plurality of loops.
+12. A hardware-implemented method of manipulating data stored in a memory, the data comprising a multidimensional array comprising a plurality of data elements, the method comprising: (i) reading (310) the data from the memory and writing (320) the data to the internal buffer; and (ii) reading (330) the data from the internal buffer and writing (340) the data to the memory, wherein step (ii) begins before step (i) is completed, and wherein synchronisation 30 is maintained between steps (i) and (H) when writing the data to the internal buffer and reading the data from the internal buffer.
+13. The method of claim 12, wherein at least one of the steps (i) and (ii) is performed using a plurality of nested loops, each loop having associated with it a corresponding 35 stride between data elements of the multidimensional array.
+14. The method of claim 13, wherein at least one loop of the plurality of nested loops is configured to iterate a different number of times depending on at least one of: (a) a loop index of at least one other loop of the plurality of nested loops; and (b) a software configurable flag.
+15. The method of claim 13 or claim 14, wherein each loop of the plurality of loops is configured to perform a variable number of iterations, the variable number being selected at runtime from a group comprising: a first number of iterations to be performed when one or more outer loops of the plurality of nested loops are in their first iteration; a second number of iterations to be performed when the one or more outer loops of the plurality of nested loops are in their end iteration.
+16. The method of any one of claims 12 to 15, wherein: the data is read (310) from the memory in discrete bursts, and/or the data is written (340) to the memory in discrete bursts, the discrete bursts having a predetermined first size; wherein the data is written (320) to the internal buffer in discrete units, and/or the data is read (330) from the internal buffer in discrete units, the discrete units having a 20 second size; and wherein the second size is different from the first size.
+17. The method of any one of claims 12 to 16, wherein at least one of the steps (i) and 00 is performed using a plurality of nested loops, each loop having associated with it a 25 corresponding stride between data elements of the multidimensional array, the method comprising, when reading (310) or writing (340) a desired segment of the multidimensional array from or to the memory, respectively, selecting the number of iterations in at least one loop, based on a relationship between the size of the desired segment and the first size
+18. The method of claim 17, comprising: determining, based on said relationship, that a discrete burst to be read (310) from the memory or written (340) to the memory contains extra data, which is additional to the desired segment and which is scheduled to be read or written in a later iteration of at least 35 one of the plurality of loops; and in response, operating on the extra data in the current iteration according to an operation scheduled for said later iteration
+19. The method of any one of claims 12 to 18, wherein the multidimensional array is stored in the memory in a storage format having storage units of a predetermined third size, wherein one or more of the dimensions of the multidimensional array are not an integer multiple of the third size.
+20. The method of claim 19, wherein at least one of the steps (i) and (ii) is performed using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, the method comprising selecting, for at least one loop atone of the pluralities of loops, a different number of iterations, when one or more outer loops of the plurality are in their end iteration, as compared with the number of iterations of said at least one loop when said one or more outer loops are not in their end iteration.
+21. The method of any one of claims 12 to 20, wherein at least one of the steps (i) and 00 is performed using a plurality of nested loops, each loop having associated with it a corresponding stride between data elements of the multidimensional array, the method further comprising: maintaining a first synchronisation counter associated with a first loop among the plurality of loops performing step (i), wherein the first synchronisation counter is incremented (325) with each iteration of the first loop; maintaining a second synchronisation counter associated with a second loop among the plurality of loops performing step OD, wherein the second synchronisation counter is incremented (345) with each iteration of the second loop; comparing (350) a current value of the first synchronisation counter with a current value of the second synchronisation counter; and controlling the progress of step (i) and or step (ii) based on a result of the comparison.
+22. A method of manufacturing, using an integrated circuit manufacturing system, the hardware unit of any one of claims 1 to 11, the method comprising: processing, using a layout processing system, a computer readable description of the hardware unit so as to generate a circuit layout description of an integrated circuit embodying the hardware unit; and manufacturing, using an integrated circuit generation system, the hardware unitaccording to the circuit layout description.
+23. Computer readable code configured to cause the method of any of claims 12 to 21 to be performed when the code is run.
+24. An integrated circuit definition dataset that, when processed in an integrated circuit manufacturing system, configures the integrated circuit manufacturing system to manufacture a hardware unit according to any one of claims 1 to 11.
+25. An integrated circuit manufacturing system configured to manufacture a hardware unit as claimed in any one of claims 1 to 11.
+GB2118301.7A
+2020-06-02
+2020-08-17
+Manipulation of data in a memory
+Active
+GB2599053B
+(
+en
+)
+Applications Claiming Priority (2)
+Application Number
+Priority Date
+Filing Date
+Title
+GBGB2008299.6A
+GB202008299D0
+(
+en
+)
+2020-06-02
+2020-06-02
+Manipulation of data in a memory
+GB2012814.6A
+GB2592087B
+(
+en
+)
+2020-06-02
+2020-08-17
+Manipulation of data in a memory
+Publications (2)
+Publication Number
+Publication Date
+GB2599053A
+true
+GB2599053A
+              (
+en
+)
+2022-03-23
+GB2599053B
+GB2599053B
+              (
+en
+)
+2022-09-14
+Family
+ID=71526344
+Family Applications (3)
+Application Number
+Title
+Priority Date
+Filing Date
+GBGB2008299.6A
+Ceased
+GB202008299D0
+(
+en
+)
+2020-06-02
+2020-06-02
+Manipulation of data in a memory
+GB2012814.6A
+Active
+GB2592087B
+(
+en
+)
+2020-06-02
+2020-08-17
+Manipulation of data in a memory
+GB2118301.7A
+Active
+GB2599053B
+(
+en
+)
+2020-06-02
+2020-08-17
+Manipulation of data in a memory
+Family Applications Before (2)
+Application Number
+Title
+Priority Date
+Filing Date
+GBGB2008299.6A
+Ceased
+GB202008299D0
+(
+en
+)
+2020-06-02
+2020-06-02
+Manipulation of data in a memory
+GB2012814.6A
+Active
+GB2592087B
+(
+en
+)
+2020-06-02
+2020-08-17
+Manipulation of data in a memory
+Country Status (4)
+Country
+Link
+US
+(
+3
+)
+US11775206B2
+(
+en
+)
+EP
+(
+2
+)
+EP3920038B1
+(
+en
+)
+CN
+(
+1
+)
+CN113760182B
+(
+en
+)
+GB
+(
+3
+)
+GB202008299D0
+(
+en
+)
+Families Citing this family (7)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US12112167B2
+(
+en
+)
+2020-06-27
+2024-10-08
+Intel Corporation
+Matrix data scatter and gather between rows and irregularly spaced memory locations
+US12474928B2
+(
+en
+)
+*
+2020-12-22
+2025-11-18
+Intel Corporation
+Processors, methods, systems, and instructions to select and store data elements from strided data element positions in a first dimension from three source two-dimensional arrays in a result two-dimensional array
+US12699747B2
+(
+en
+)
+2020-12-22
+2026-08-04
+Intel Corporation
+Processors, methods, systems, and instructions to select and store data elements from two source two-dimensional arrays indicated by permute control elements in a result two-dimensional array
+GB2604924B
+(
+en
+)
+2021-03-19
+2024-06-19
+Imagination Tech Ltd
+Methods and systems for generating the gradients of a loss function with respect to the weights of a convolution layer
+US11704130B2
+(
+en
+)
+*
+2021-08-16
+2023-07-18
+Micron Technology, Inc.
+Indexing external memory in a reconfigurable compute fabric
+US12105625B2
+(
+en
+)
+*
+2022-01-29
+2024-10-01
+Ceremorphic, Inc.
+Programmable multi-level data access address generator
+EP4361891A1
+(
+en
+)
+2022-10-31
+2024-05-01
+Imagination Technologies Limited
+Implementing a scatter function on a neural network accelerator
+Citations (5)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US9330740B1
+(
+en
+)
+*
+2013-12-18
+2016-05-03
+Altera Corporation
+First-in first-out circuits and methods
+US20160124889A1
+(
+en
+)
+*
+2014-11-03
+2016-05-05
+Chanpreet Singh
+Asynchronous fifo buffer with johnson code write pointer
+US20180300602A1
+(
+en
+)
+*
+2017-04-17
+2018-10-18
+Microsoft Technology Licensing, Llc
+Minimizing memory reads and increasing performance of a neural network environment using a directed line buffer
+US20190340014A1
+(
+en
+)
+*
+2018-05-04
+2019-11-07
+Apple Inc.
+Systems And Methods For Task Switching In Neural Network Processor
+US20200133854A1
+(
+en
+)
+*
+2018-10-29
+2020-04-30
+Electronics And Telecommunications Research Institute
+Neural network system including data moving controller
+Family Cites Families (33)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US2891883A
+(
+en
+)
+*
+1955-06-14
+1959-06-23
+Gen Electric
+Magnetic nickel base material and method of making
+US3918297A
+(
+en
+)
+*
+1974-10-03
+1975-11-11
+Gen Electric
+Acoustic imaging apparatus with gray scale display
+US4237551A
+(
+en
+)
+*
+1978-12-22
+1980-12-02
+Granger Associates
+Transmultiplexer
+US5148547A
+(
+en
+)
+*
+1988-04-08
+1992-09-15
+Thinking Machines Corporation
+Method and apparatus for interfacing bit-serial parallel processors to a coprocessor
+US5557734A
+(
+en
+)
+*
+1994-06-17
+1996-09-17
+Applied Intelligent Systems, Inc.
+Cache burst architecture for parallel processing, such as for image processing
+US5659781A
+(
+en
+)
+*
+1994-06-29
+1997-08-19
+Larson; Noble G.
+Bidirectional systolic ring network
+JPH10134377A
+(
+en
+)
+1996-10-28
+1998-05-22
+Nec Corp
+Optical head device
+JPH10207868A
+(
+en
+)
+*
+1997-01-21
+1998-08-07
+Sharp Corp
+Two-dimensional array transposition circuit
+US5960468A
+(
+en
+)
+*
+1997-04-30
+1999-09-28
+Sony Corporation
+Asynchronous memory interface for a video processor with a 2N sized buffer and N+1 bit wide gray coded counters
+US5953531A
+(
+en
+)
+*
+1997-07-25
+1999-09-14
+International Business Machines Corporation
+Method of, system for, and computer program product for minimizing loop execution time by optimizing block/tile sizes
+US5938763A
+(
+en
+)
+*
+1997-08-06
+1999-08-17
+Zenith Electronics Corporation
+System for transposing data from column order to row order
+GB2411745B
+(
+en
+)
+*
+2004-03-02
+2006-08-02
+Imagination Tech Ltd
+Method and apparatus for management of control flow in a simd device
+US20050240806A1
+(
+en
+)
+*
+2004-03-30
+2005-10-27
+Hewlett-Packard Development Company, L.P.
+Diagnostic memory dump method in a redundant processor
+US7254679B2
+(
+en
+)
+*
+2004-08-04
+2007-08-07
+Infineon Technologies Ag
+Computer system for data processing and method for the transfer of an array segment of an affine-indexed multi-dimensional array referenced in a loop nest from a first memory to a second memory
+KR100826343B1
+(
+en
+)
+*
+2004-10-14
+2008-05-02
+삼성전기주식회사
+Trans pose method and device
+US7398484B2
+(
+en
+)
+*
+2005-04-27
+2008-07-08
+Microsoft Corporation
+Memory efficient array transposition via multi pass tiling
+US8079019B2
+(
+en
+)
+*
+2007-11-21
+2011-12-13
+Replay Solutions, Inc.
+Advancing and rewinding a replayed program execution
+US8095745B1
+(
+en
+)
+*
+2006-08-07
+2012-01-10
+Marvell International Ltd.
+Non-sequential transfer of data from a memory
+GB2443277B
+(
+en
+)
+*
+2006-10-24
+2011-05-18
+Advanced Risc Mach Ltd
+Performing diagnostics operations upon an asymmetric multiprocessor apparatus
+US7861118B2
+(
+en
+)
+*
+2007-03-30
+2010-12-28
+Microsoft Corporation
+Machine instruction level race condition detection
+US20190377580A1
+(
+en
+)
+*
+2008-10-15
+2019-12-12
+Hyperion Core Inc.
+Execution of instructions based on processor and data availability
+US8825730B1
+(
+en
+)
+*
+2011-10-04
+2014-09-02
+Altera Corporation
+Matrix decomposition using dataflow techniques
+GB2497154B
+(
+en
+)
+*
+2012-08-30
+2013-10-16
+Imagination Tech Ltd
+Tile based interleaving and de-interleaving for digital signal processing
+RU2618508C2
+(
+en
+)
+*
+2012-12-27
+2017-05-04
+Хуавэй Текнолоджиз Ко., Лтд.
+Method for returning channel status information, user equipment and base station
+US10817528B2
+(
+en
+)
+*
+2015-12-15
+2020-10-27
+Futurewei Technologies, Inc.
+System and method for data warehouse engine
+CA3019490A1
+(
+en
+)
+*
+2016-05-13
+2017-11-16
+Sony Corporation
+Image processing apparatus and method
+US9952831B1
+(
+en
+)
+*
+2017-02-16
+2018-04-24
+Google Llc
+Transposing in a matrix-vector processor
+US10743002B2
+(
+en
+)
+*
+2017-03-03
+2020-08-11
+Gopro, Inc.
+Sequential in-place blocking transposition for image signal processing
+US10846253B2
+(
+en
+)
+*
+2017-12-21
+2020-11-24
+Advanced Micro Devices, Inc.
+Dynamic page state aware scheduling of read/write burst transactions
+US10628141B2
+(
+en
+)
+*
+2018-05-07
+2020-04-21
+Intel Corporation
+Compiler transformation with loop and data partitioning
+US20200202198A1
+(
+en
+)
+*
+2018-12-21
+2020-06-25
+Waymo Llc
+Neural network processor
+US11726757B2
+(
+en
+)
+*
+2019-08-14
+2023-08-15
+Nvidia Corporation
+Processor for performing dynamic programming according to an instruction, and a method for configuring a processor for dynamic programming via an instruction
+GB2631368B
+(
+en
+)
+*
+2021-01-04
+2025-08-06
+Imagination Tech Ltd
+Neural network comprising matrix multiplication
+2020
+2020-06-02
+GB
+GBGB2008299.6A
+patent/GB202008299D0/en
+not_active
+Ceased
+2020-08-17
+GB
+GB2012814.6A
+patent/GB2592087B/en
+active
+Active
+2020-08-17
+GB
+GB2118301.7A
+patent/GB2599053B/en
+active
+Active
+2021
+2021-05-31
+CN
+CN202110601579.7A
+patent/CN113760182B/en
+active
+Active
+2021-06-01
+EP
+EP21177174.6A
+patent/EP3920038B1/en
+active
+Active
+2021-06-01
+EP
+EP24190142.0A
+patent/EP4425348A3/en
+active
+Pending
+2021-06-02
+US
+US17/336,701
+patent/US11775206B2/en
+active
+Active
+2023
+2023-10-03
+US
+US18/376,094
+patent/US12602185B2/en
+active
+Active
+2026
+2026-03-18
+US
+US19/570,508
+patent/US20260211579A1/en
+active
+Pending
+Patent Citations (5)
+* Cited by examiner, † Cited by third party
+Publication number
+Priority date
+Publication date
+Assignee
+Title
+US9330740B1
+(
+en
+)
+*
+2013-12-18
+2016-05-03
+Altera Corporation
+First-in first-out circuits and methods
+US20160124889A1
+(
+en
+)
+*
+2014-11-03
+2016-05-05
+Chanpreet Singh
+Asynchronous fifo buffer with johnson code write pointer
+US20180300602A1
+(
+en
+)
+*
+2017-04-17
+2018-10-18
+Microsoft Technology Licensing, Llc
+Minimizing memory reads and increasing performance of a neural network environment using a directed line buffer
+US20190340014A1
+(
+en
+)
+*
+2018-05-04
+2019-11-07
+Apple Inc.
+Systems And Methods For Task Switching In Neural Network Processor
+US20200133854A1
+(
+en
+)
+*
+2018-10-29
+2020-04-30
+Electronics And Telecommunications Research Institute
+Neural network system including data moving controller
+Also Published As
+Publication number
+Publication date
+EP4425348A2
+(
+en
+)
+2024-09-04
+US11775206B2
+(
+en
+)
+2023-10-03
+GB202008299D0
+(
+en
+)
+2020-07-15
+US20260211579A1
+(
+en
+)
+2026-07-23
+EP3920038B1
+(
+en
+)
+2024-09-04
+GB2592087B
+(
+en
+)
+2022-02-16
+US20210373801A1
+(
+en
+)
+2021-12-02
+GB2599053B
+(
+en
+)
+2022-09-14
+GB2592087A
+(
+en
+)
+2021-08-18
+EP3920038A1
+(
+en
+)
+2021-12-08
+CN113760182A
+(
+en
+)
+2021-12-07
+GB202012814D0
+(
+en
+)
+2020-09-30
+US20240028256A1
+(
+en
+)
+2024-01-25
+US12602185B2
+(
+en
+)
+2026-04-14
+EP4425348A3
+(
+en
+)
+2024-12-04
+CN113760182B
+(
+en
+)
+2024-07-12
+Similar Documents
+Publication
+Publication Date
+Title
+US12602185B2
+(
+en
+)
+2026-04-14
+Maintaining synchronisation between memory writing and reading blocks using an internal buffer and a control channel
+US20250278605A1
+(
+en
+)
+2025-09-04
+Buffer Addressing for a Convolutional Neural Network
+US20220129741A1
+(
+en
+)
+2022-04-28
+Implementation of a neural network in multicore hardware
+CN122693745A
+(
+en
+)
+2026-09-04
+Neural network including matrix multiplication
+CN115545174A
+(
+en
+)
+2022-12-30
+Neural Networks Including Matrix Multiplication
+US20240354560A1
+(
+en
+)
+2024-10-24
+Hardware implementation of a neural network
+US12725019B2
+(
+en
+)
+2026-09-01
+Processing blocks of input data depthwise through layers of a neural network
+EP3843045B1
+(
+en
+)
+2022-06-22
+Task merging
+US12614063B2
+(
+en
+)
+2026-04-28
+Implementation of argmax or argmin in hardware
+GB2585810A
+(
+en
+)
+2021-01-20
+Buffer addressing for a convolutional neural network
+US20240232597A1
+(
+en
+)
+2024-07-11
+Mapping neural networks to hardware
+US12824735B2
+(
+en
+)
+2026-12-08
+Implementing neural networks in hardware
+EP4586082A1
+(
+en
+)
+2025-07-16
+Segment load and stores
+US20250378617A1
+(
+en
+)
+2025-12-11
+Shuffle accelerator for graphics processing unit
+GB2703004A
+(
+en
+)
+2026-07-08
+Multiplication of a sparse matrix and a dense matrix to determine an output matrix on a processing unit
+GB2702832A
+(
+en
+)
+2026-07-01
+Multiplication of sparse matrix and a dense matrix to determine an output matrix on a processing unit
+GB2702797A
+(
+en
+)
+2026-07-01
+Multiplication of a sparse matrix and a dense matrix to determine an output matrix on a processing unit
+GB2637252A
+(
+en
+)
+2025-07-16
+Implementing neural networks in hardware
+GB2625738A
+(
+en
+)
+2024-07-03
+Implementing neural networks in hardware
+GB2621217A
+(
+en
+)
+2024-02-07
+Implementation of a neural network in multicore hardware
+Legal Events
+Date
+Code
+Title
+Description
+2024-09-18
+732E
+Amendments to the register in respect of changes of name or changes affecting rights (sect. 32/1977)
+Free format text
+:
+REGISTERED BETWEEN 20240822 AND 20240828

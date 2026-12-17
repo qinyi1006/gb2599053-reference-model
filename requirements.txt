@@ -1,0 +1,4 @@
+# Core model and burst demo use only the Python standard library.
+# Dependencies below are for independent verification and figures.
+numpy>=1.24
+matplotlib>=3.6

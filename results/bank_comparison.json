@@ -1,0 +1,30 @@
+{
+  "one_bank": {
+    "ticks": 51,
+    "tiles": 4,
+    "read_bursts": 16,
+    "write_bursts": 18,
+    "burst_bytes": 4,
+    "read_bus_bytes": 64,
+    "write_bus_bytes": 72,
+    "payload_bytes": 35,
+    "buffer_bytes": 12,
+    "reader_full_stall_ticks": 28,
+    "writer_empty_stall_ticks": 16,
+    "concurrent_io_ticks": 0
+  },
+  "two_banks": {
+    "ticks": 41,
+    "tiles": 4,
+    "read_bursts": 16,
+    "write_bursts": 18,
+    "burst_bytes": 4,
+    "read_bus_bytes": 64,
+    "write_bus_bytes": 72,
+    "payload_bytes": 35,
+    "buffer_bytes": 24,
+    "reader_full_stall_ticks": 10,
+    "writer_empty_stall_ticks": 5,
+    "concurrent_io_ticks": 5
+  }
+}

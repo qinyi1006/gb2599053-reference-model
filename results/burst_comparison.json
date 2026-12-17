@@ -1,0 +1,149 @@
+{
+  "shape": [
+    3,
+    300
+  ],
+  "burst_bytes": 128,
+  "assumptions": "uint8, packed rows, padded backing allocation; reads only",
+  "cases": {
+    "baseline": {
+      "read_bursts": 14,
+      "bus_read_bytes": 1792,
+      "prefetched_elements": 0,
+      "reused_elements": 0,
+      "peak_buffer_elements": 384,
+      "buffer_capacity_elements": 768,
+      "stripes": [
+        [
+          0,
+          128
+        ],
+        [
+          128,
+          256
+        ],
+        [
+          256,
+          300
+        ]
+      ],
+      "read_addresses": [
+        0,
+        256,
+        384,
+        512,
+        640,
+        128,
+        384,
+        512,
+        640,
+        768,
+        256,
+        512,
+        768,
+        896
+      ],
+      "matches_reference": true
+    },
+    "merge_only": {
+      "read_bursts": 12,
+      "bus_read_bytes": 1536,
+      "prefetched_elements": 0,
+      "reused_elements": 0,
+      "peak_buffer_elements": 516,
+      "buffer_capacity_elements": 768,
+      "stripes": [
+        [
+          0,
+          128
+        ],
+        [
+          128,
+          300
+        ]
+      ],
+      "read_addresses": [
+        0,
+        256,
+        384,
+        512,
+        640,
+        128,
+        256,
+        384,
+        512,
+        640,
+        768,
+        896
+      ],
+      "matches_reference": true
+    },
+    "reuse_only": {
+      "read_bursts": 10,
+      "bus_read_bytes": 1280,
+      "prefetched_elements": 208,
+      "reused_elements": 208,
+      "peak_buffer_elements": 508,
+      "buffer_capacity_elements": 768,
+      "stripes": [
+        [
+          0,
+          128
+        ],
+        [
+          128,
+          256
+        ],
+        [
+          256,
+          300
+        ]
+      ],
+      "read_addresses": [
+        0,
+        256,
+        384,
+        512,
+        640,
+        128,
+        512,
+        768,
+        256,
+        896
+      ],
+      "matches_reference": true
+    },
+    "reuse_and_merge": {
+      "read_bursts": 10,
+      "bus_read_bytes": 1280,
+      "prefetched_elements": 124,
+      "reused_elements": 124,
+      "peak_buffer_elements": 516,
+      "buffer_capacity_elements": 768,
+      "stripes": [
+        [
+          0,
+          128
+        ],
+        [
+          128,
+          300
+        ]
+      ],
+      "read_addresses": [
+        0,
+        256,
+        384,
+        512,
+        640,
+        128,
+        256,
+        512,
+        768,
+        896
+      ],
+      "matches_reference": true
+    }
+  },
+  "read_burst_reduction_percent": 28.571428571428573
+}
